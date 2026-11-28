@@ -1,0 +1,132 @@
+{
+  "bank_entries": 1718,
+  "unique_bank_entries": 1718,
+  "patch_definitions": 1718,
+  "sample_files": 2048,
+  "base_sample_files": 1579,
+  "supplemental_sample_files": 469,
+  "supplements": [
+    "/mnt/data/symple.zip",
+    "/mnt/data/bb_drums.zip"
+  ],
+  "zones": 2048,
+  "missing_sample_references": 0,
+  "bank_mismatches": 0,
+  "zone_errors": 0,
+  "wav_header_warnings": 0,
+  "wav_formats": [
+    {
+      "codec": 1,
+      "channels": 1,
+      "sample_rate": 48000,
+      "bits": 16,
+      "count": 2048
+    }
+  ],
+  "candidate_families": 110,
+  "complete_four_role_families": 4,
+  "three_role_families": 26,
+  "two_role_families": 80,
+  "top_candidates": [
+    {
+      "family": "tumblingdown",
+      "roles": 4,
+      "patches": 14
+    },
+    {
+      "family": "clouds",
+      "roles": 4,
+      "patches": 10
+    },
+    {
+      "family": "almostthere",
+      "roles": 4,
+      "patches": 7
+    },
+    {
+      "family": "kings",
+      "roles": 4,
+      "patches": 7
+    },
+    {
+      "family": "kitch",
+      "roles": 3,
+      "patches": 12
+    },
+    {
+      "family": "skyline",
+      "roles": 3,
+      "patches": 12
+    },
+    {
+      "family": "sunsetpier",
+      "roles": 3,
+      "patches": 11
+    },
+    {
+      "family": "tokyo",
+      "roles": 3,
+      "patches": 11
+    },
+    {
+      "family": "bigdreamer",
+      "roles": 3,
+      "patches": 10
+    },
+    {
+      "family": "onyx",
+      "roles": 3,
+      "patches": 10
+    },
+    {
+      "family": "seeuagain",
+      "roles": 3,
+      "patches": 10
+    },
+    {
+      "family": "darkdays",
+      "roles": 3,
+      "patches": 9
+    },
+    {
+      "family": "bubblegum",
+      "roles": 3,
+      "patches": 8
+    },
+    {
+      "family": "dbump",
+      "roles": 3,
+      "patches": 8
+    },
+    {
+      "family": "luminate",
+      "roles": 3,
+      "patches": 8
+    },
+    {
+      "family": "purpledusk",
+      "roles": 3,
+      "patches": 8
+    },
+    {
+      "family": "seasons",
+      "roles": 3,
+      "patches": 8
+    },
+    {
+      "family": "candyfloss",
+      "roles": 3,
+      "patches": 7
+    },
+    {
+      "family": "getdown",
+      "roles": 3,
+      "patches": 6
+    },
+    {
+      "family": "her",
+      "roles": 3,
+      "patches": 6
+    }
+  ]
+}

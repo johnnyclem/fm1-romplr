@@ -1,0 +1,61 @@
+{
+  "preset_id": "acoustic_note_guitar_almostthere",
+  "bpm": 120,
+  "ppq": 480,
+  "events": [
+    {
+      "tick": 0,
+      "type": "on",
+      "note": 60,
+      "velocity": 100
+    },
+    {
+      "tick": 480,
+      "type": "off",
+      "note": 60,
+      "velocity": 0
+    },
+    {
+      "tick": 480,
+      "type": "on",
+      "note": 64,
+      "velocity": 100
+    },
+    {
+      "tick": 960,
+      "type": "off",
+      "note": 64,
+      "velocity": 0
+    },
+    {
+      "tick": 960,
+      "type": "on",
+      "note": 67,
+      "velocity": 100
+    },
+    {
+      "tick": 1440,
+      "type": "off",
+      "note": 67,
+      "velocity": 0
+    },
+    {
+      "tick": 1440,
+      "type": "on",
+      "note": 72,
+      "velocity": 100
+    },
+    {
+      "tick": 1920,
+      "type": "off",
+      "note": 72,
+      "velocity": 0
+    }
+  ],
+  "render": {
+    "frames": 144001,
+    "seconds": 3.000020833333333,
+    "peak_before_clip": 0.7652473121935262,
+    "note_count": 4
+  }
+}

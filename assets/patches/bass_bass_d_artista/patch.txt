@@ -1,0 +1,8 @@
+NAME Bass D Artista
+ONESHOT 0
+ATTACK 0.0050
+DECAY 0.1000
+SUSTAIN 0.8500
+RELEASE 0.3500
+LEVEL 0.9000
+ZONE 38 0 127 samples/rmplr/bass/bass_bass_d_artista.wav 1.0

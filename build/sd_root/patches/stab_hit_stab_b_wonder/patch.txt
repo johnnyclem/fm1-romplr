@@ -1,0 +1,8 @@
+NAME Stab B Wonder
+ONESHOT 0
+ATTACK 0.0050
+DECAY 0.1000
+SUSTAIN 0.8500
+RELEASE 0.3500
+LEVEL 0.9000
+ZONE 59 0 127 samples/rmplr/stab_hit/stab_hit_stab_b_wonder.wav 1.0

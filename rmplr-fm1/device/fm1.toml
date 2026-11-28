@@ -1,0 +1,28 @@
+# RmPLR standalone package. Dev identity FM-1_7000. Not Felucca's FM-1_918 and not the template's FM-1_11.
+name = "rmplr"
+id_prefix = "FM-1_70"
+usb_manufacturer = "RmPLR"
+usb_product = "RmPLR FM-1"
+ble = false
+ble_central = false
+companion = false
+o2 = ["fw/engine/mul.c", "fw/engine/envelope.c", "fw/engine/voices.c",
+      "fw/engine/sample_cache.c", "fw/engine/sampler.c",
+      "fw/library/categories.c", "fw/library/sets.c",
+      "fw/performance/recorder.c", "fw/performance/sequencer.c",
+      "fw/performance/arp.c", "fw/performance/fx.c",
+      "str.c", "div64.c"]
+o2_cflags = ["-DRMPLR_DEVICE"]
+include = ["fw/engine", "fw/library", "fw/performance"]
+device_include = ["inc"]
+asm = ["bank.S"]
+gen = ["gen_bank.py"]
+# The sample blob is disassembled with the image. PCM bytes are not code.
+rom_check_skip = ["rmplr_bank_blob"]
+words = "words.tsv"
+author = "Johnny"
+licence = "MIT"
+tagline = "Standalone RmPLR rompler for the FM-1"
+description = "Plays a compact RmPLR bank from the FM-1 keyboard. Four instruments, each with its own patch and MIDI loop. Home, arp, sequencer, and record open directly. A held key sustains. A loop record can force a one-shot or a single pass. The full library stays on the computer."
+tags = ["sampler", "midi"]
+credits = "Built on fm1-base and felucca-bsp. The bank is a trimmed RmPLR subset."

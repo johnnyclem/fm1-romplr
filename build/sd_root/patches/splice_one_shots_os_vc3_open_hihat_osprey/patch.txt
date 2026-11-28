@@ -1,0 +1,8 @@
+NAME OS_VC3_open_hihat_ospr
+ONESHOT 1
+ATTACK 0.0010
+DECAY 0.1000
+SUSTAIN 1.0000
+RELEASE 0.0500
+LEVEL 0.9000
+ZONE 60 0 127 samples/rmplr/splice_one_shots/splice_one_shots_os_vc3_open_hihat_osprey.wav 1.0

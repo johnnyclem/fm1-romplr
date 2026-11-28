@@ -1,0 +1,34 @@
+# SPDX-License-Identifier: MIT
+# RmPLR words for a screen reader. Text on the screen, then what to say.
+# url: https://example.invalid/rmplr/words/
+RMPLR	rompler
+PATCH	patch
+SET	set
+REC	record
+LIB	library
+SYNTH	synth
+BASS	bass
+CHORD	chord
+LEAD	lead
+OCT	octave
+PART	part
+BANK	bank
+ARMED	armed
+STOPPED	stopped
+HOME	home
+ARP	arp
+SEQ	sequence
+PLAY	play
+LOOP	loop
+ECHO	echo
+DELAY	delay
+ROOM	room
+OFF	off
+UP	up
+FX	effects
+LOCK	lock
+UNLOCK	unlock
+RUN	run
+STOP	stop
+ON	on
+NONE	none

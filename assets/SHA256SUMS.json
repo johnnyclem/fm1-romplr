@@ -1,0 +1,14 @@
+{
+  "Rompler_SD_CARD.zip": {
+    "sha256": "825ebe1e0f4b0ed3dfc1b0486e8bbd4fa4e9dc056a1f07c0d6a1081f3710ac29",
+    "size_bytes": 361137694
+  },
+  "symple.zip": {
+    "sha256": "bf372be0c8d173637382082b7ae84bfdb04065c49fbb31be0717a1bb05c1fd47",
+    "size_bytes": 299352004
+  },
+  "bb_drums.zip": {
+    "sha256": "99eabb748bab4cc0f419e5f9630b38d27a213c28e8cb06d7ee82c37e46e7244b",
+    "size_bytes": 5857424
+  }
+}

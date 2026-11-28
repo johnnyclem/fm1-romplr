@@ -1,0 +1,8 @@
+NAME Chord OrganHyb 11
+ONESHOT 1
+ATTACK 0.0010
+DECAY 0.1000
+SUSTAIN 1.0000
+RELEASE 0.0500
+LEVEL 0.9000
+ZONE 60 0 127 samples/rmplr/chord/chord_chord_organhyb_11.wav 1.0

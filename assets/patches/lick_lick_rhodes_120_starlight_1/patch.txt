@@ -1,0 +1,8 @@
+NAME Lick Rhodes[120] Starl
+ONESHOT 1
+ATTACK 0.0010
+DECAY 0.1000
+SUSTAIN 1.0000
+RELEASE 0.0500
+LEVEL 0.9000
+ZONE 60 0 127 samples/rmplr/lick/lick_lick_rhodes_120_starlight_1.wav 1.0

@@ -1,0 +1,14 @@
+[package]
+name = "rmplr-mod"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "RmPLR instrument mode for the stock MPC Sample application"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+rmplr-core = { path = "../core" }
+mpc-sample-sdk = { git = "https://github.com/ioma8/mpc-sample-sdk", tag = "v0.8.0" }

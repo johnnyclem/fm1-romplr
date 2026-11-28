@@ -1,0 +1,2097 @@
+[
+  {
+    "family": "tumblingdown",
+    "filled_roles": 4,
+    "complete": true,
+    "parts": {
+      "synth": [
+        "synth_note_pad_tumblingdown_1",
+        "synth_note_pad_tumblingdown_2",
+        "synth_note_pad_tumblingdown_3",
+        "synth_note_pad_tumblingdown_4",
+        "synth_note_synth_tumblingdown"
+      ],
+      "bass": [
+        "synth_note_bass_tumblingdown"
+      ],
+      "chord": [
+        "chord_chord_tumblingdown_1",
+        "chord_chord_tumblingdown_2",
+        "chord_chord_tumblingdown_3",
+        "chord_chord_tumblingdown_4"
+      ],
+      "lead": [
+        "acoustic_note_guitar_tumblingdown_1",
+        "acoustic_note_guitar_tumblingdown_2",
+        "acoustic_note_guitar_tumblingdown_3",
+        "acoustic_note_guitar_tumblingdown_4"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "clouds",
+    "filled_roles": 4,
+    "complete": true,
+    "parts": {
+      "synth": [
+        "synth_note_synth_clouds_1",
+        "synth_note_synth_clouds_2",
+        "synth_note_synth_clouds_3"
+      ],
+      "bass": [
+        "synth_note_bass_clouds"
+      ],
+      "chord": [
+        "chord_chord_clouds_1",
+        "chord_chord_clouds_2",
+        "chord_chord_clouds_3",
+        "chord_chord_clouds_4"
+      ],
+      "lead": [
+        "acoustic_note_flute_clouds",
+        "acoustic_note_guitar_clouds"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "almostthere",
+    "filled_roles": 4,
+    "complete": true,
+    "parts": {
+      "synth": [
+        "synth_note_synth_almostthere"
+      ],
+      "bass": [
+        "synth_note_bass_almostthere"
+      ],
+      "chord": [
+        "chord_chord_almostthere_1",
+        "chord_chord_almostthere_2",
+        "chord_chord_almostthere_3",
+        "chord_chord_almostthere_4"
+      ],
+      "lead": [
+        "acoustic_note_guitar_almostthere"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "kings",
+    "filled_roles": 4,
+    "complete": true,
+    "parts": {
+      "synth": [
+        "keys_keys_c_kings_msv",
+        "synth_note_synth_kings"
+      ],
+      "bass": [
+        "bass_bass_c_kings_prsm"
+      ],
+      "chord": [
+        "synth_misc_chord_a_kings",
+        "synth_misc_chord_am_kings",
+        "synth_misc_chord_c_kings"
+      ],
+      "lead": [
+        "synth_lead_lead_c_kings_mnrk"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "kitch",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_kitch_1",
+        "synth_note_pad_kitch_2",
+        "synth_note_pad_kitch_3",
+        "synth_note_pad_kitch_4",
+        "synth_note_synth_kitch_1",
+        "synth_note_synth_kitch_2",
+        "synth_note_synth_kitch_3"
+      ],
+      "bass": [
+        "synth_note_bass_kitch"
+      ],
+      "chord": [
+        "chord_chord_kitch_1",
+        "chord_chord_kitch_2",
+        "chord_chord_kitch_3",
+        "chord_chord_kitch_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "skyline",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_skyline_1",
+        "synth_note_pad_skyline_2",
+        "synth_note_pad_skyline_3",
+        "synth_note_synth_skyline"
+      ],
+      "bass": [
+        "synth_note_bass_c_skyline_msv",
+        "synth_note_bass_skyline"
+      ],
+      "chord": [
+        "chord_chord_skyline_1",
+        "chord_chord_skyline_2",
+        "chord_chord_skyline_3",
+        "chord_chord_skyline_4",
+        "chord_chord_skyline_5",
+        "chord_chord_skyline_6"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "sunsetpier",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_sunsetpier_1",
+        "synth_note_pad_sunsetpier_2",
+        "synth_note_pad_sunsetpier_3",
+        "synth_note_pad_sunsetpier_4",
+        "synth_note_synth_sunsetpier_1",
+        "synth_note_synth_sunsetpier_2"
+      ],
+      "bass": [
+        "synth_note_bass_sunsetpier"
+      ],
+      "chord": [
+        "chord_chord_sunsetpier_1",
+        "chord_chord_sunsetpier_2",
+        "chord_chord_sunsetpier_3",
+        "chord_chord_sunsetpier_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "tokyo",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_tokyo"
+      ],
+      "bass": [
+        "synth_note_bass_tokyo_1",
+        "synth_note_bass_tokyo_2"
+      ],
+      "chord": [
+        "chord_chord_tokyo_1",
+        "chord_chord_tokyo_2",
+        "chord_chord_tokyo_3",
+        "chord_chord_tokyo_4",
+        "chord_pluck_tokyo_1",
+        "chord_pluck_tokyo_2",
+        "chord_pluck_tokyo_3",
+        "chord_pluck_tokyo_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "bigdreamer",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_bigdreamer_1",
+        "synth_note_synth_bigdreamer_2",
+        "synth_note_synth_bigdreamer_3",
+        "synth_note_synth_bigdreamer_4"
+      ],
+      "bass": [
+        "synth_note_bass_bigdreamer_1",
+        "synth_note_bass_bigdreamer_2",
+        "synth_note_bass_bigdreamer_3"
+      ],
+      "chord": [
+        "chord_chord_bigdreamer_1",
+        "chord_chord_bigdreamer_2",
+        "chord_chord_bigdreamer_3"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "onyx",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_onyx_msv",
+        "synth_note_synth_onyx_1",
+        "synth_note_synth_onyx_2",
+        "synth_note_synth_onyx_3"
+      ],
+      "bass": [
+        "synth_note_bass_onyx_1",
+        "synth_note_bass_onyx_2",
+        "synth_note_bass_onyx_3"
+      ],
+      "chord": [
+        "chord_chord_onyx_1",
+        "chord_chord_onyx_2",
+        "chord_chord_onyx_3"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "seeuagain",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_seeuagain_1",
+        "synth_note_synth_seeuagain_2",
+        "synth_note_synth_seeuagain_3",
+        "synth_note_synth_seeuagain_4"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_seeuagain_1",
+        "chord_chord_seeuagain_2",
+        "chord_chord_seeuagain_3",
+        "chord_chord_seeuagain_4"
+      ],
+      "lead": [
+        "acoustic_note_guitar_seeuagain_2",
+        "acoustic_note_guitar_seeuagain_3"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "darkdays",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_darkdays_1",
+        "synth_note_pad_darkdays_2",
+        "synth_note_synth_darkdays"
+      ],
+      "bass": [
+        "synth_note_bass_darkdays_1",
+        "synth_note_bass_darkdays_2"
+      ],
+      "chord": [
+        "chord_chord_darkdays_1",
+        "chord_chord_darkdays_2",
+        "chord_chord_darkdays_3",
+        "chord_chord_darkdays_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "bubblegum",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_bubblegum_1",
+        "synth_note_pad_bubblegum_2",
+        "synth_note_synth_c_bubblegum_prsm"
+      ],
+      "bass": [
+        "synth_note_bass_c_bubblegum_msv"
+      ],
+      "chord": [
+        "chord_chord_bubblegum_1",
+        "chord_chord_bubblegum_2",
+        "chord_chord_bubblegum_3",
+        "chord_chord_bubblegum_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "dbump",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_a_dbump",
+        "synth_note_synth_am_dbump",
+        "synth_note_synth_c_dbump",
+        "synth_note_synth_e_dbump",
+        "synth_note_synth_g_dbump"
+      ],
+      "bass": [
+        "synth_note_bass_d_dbump"
+      ],
+      "chord": [
+        "chord_chord_bm_dbump",
+        "chord_chord_em_dbump"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "luminate",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_luminate_1",
+        "synth_note_synth_luminate_2",
+        "synth_note_synth_luminate_3"
+      ],
+      "bass": [
+        "synth_note_bass_luminate"
+      ],
+      "chord": [
+        "chord_chord_luminate_1",
+        "chord_chord_luminate_2",
+        "chord_chord_luminate_3",
+        "chord_chord_luminate_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "purpledusk",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_purpledusk"
+      ],
+      "bass": [
+        "synth_note_bass_purpledusk"
+      ],
+      "chord": [
+        "chord_chord_purpledusk_1",
+        "chord_chord_purpledusk_2",
+        "chord_chord_purpledusk_3",
+        "chord_chord_purpledusk_4",
+        "chord_chord_purpledusk_5",
+        "chord_chord_purpledusk_6"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "seasons",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_seasons_1",
+        "synth_note_synth_seasons_2"
+      ],
+      "bass": [
+        "synth_note_bass_c_seasons_msv"
+      ],
+      "chord": [
+        "chord_chord_seasons_1",
+        "chord_chord_seasons_2",
+        "chord_chord_seasons_3",
+        "chord_chord_seasons_4",
+        "chord_chord_seasons_5"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "candyfloss",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_candyfloss_1",
+        "synth_note_synth_candyfloss_2"
+      ],
+      "bass": [
+        "synth_note_bass_candyfloss"
+      ],
+      "chord": [
+        "chord_chord_candyfloss_1",
+        "chord_chord_candyfloss_2",
+        "chord_chord_candyfloss_3",
+        "chord_chord_candyfloss_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "getdown",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_getdown"
+      ],
+      "bass": [
+        "synth_note_bass_getdown"
+      ],
+      "chord": [
+        "chord_chord_getdown_1",
+        "chord_chord_getdown_2",
+        "chord_chord_getdown_3",
+        "chord_chord_getdown_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "her",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_her_1",
+        "synth_note_pad_her_2",
+        "synth_note_pad_her_3",
+        "synth_note_pad_her_4"
+      ],
+      "bass": [
+        "synth_note_bass_her"
+      ],
+      "chord": [],
+      "lead": [
+        "acoustic_note_guitar_her"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "hologram",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_hologram_msv"
+      ],
+      "chord": [
+        "chord_chord_hologram_1",
+        "chord_chord_hologram_2",
+        "chord_chord_hologram_3",
+        "chord_chord_hologram_4"
+      ],
+      "lead": [
+        "synth_note_lead_c_hologram_prsm"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "waitinggame",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_waitinggame"
+      ],
+      "bass": [
+        "synth_note_bass_waitinggame"
+      ],
+      "chord": [
+        "chord_chord_waitinggame_1",
+        "chord_chord_waitinggame_2",
+        "chord_chord_waitinggame_3",
+        "chord_chord_waitinggame_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "whitehorses",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_whitehorses"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_whitehorses_1",
+        "chord_chord_whitehorses_2",
+        "chord_chord_whitehorses_3",
+        "chord_chord_whitehorses_4"
+      ],
+      "lead": [
+        "acoustic_note_guitar_whitehorses"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "alice",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_alice"
+      ],
+      "bass": [
+        "synth_note_bass_b_alice",
+        "synth_note_bass_g_alice"
+      ],
+      "chord": [
+        "chord_rhodes_am_alice"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "artista",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "organ_organ_d_artista"
+      ],
+      "bass": [
+        "bass_bass_d_artista"
+      ],
+      "chord": [
+        "synth_misc_chord_am_artista",
+        "synth_misc_chord_dm_artista"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "kalahari",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_f_kalahari_msv"
+      ],
+      "bass": [
+        "synth_note_bass_e_kalahari_1",
+        "synth_note_bass_e_kalahari_2"
+      ],
+      "chord": [
+        "chord_chord_a_m_kalahari"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "nicechance",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_nicechance"
+      ],
+      "bass": [
+        "bass_bass_c_nicechance_prsm",
+        "bass_bassslide_nicechance"
+      ],
+      "chord": [
+        "chord_chord_nicechance"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "underworld",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_underworld_msv_1",
+        "synth_note_synth_c_underworld_msv_2"
+      ],
+      "bass": [
+        "synth_note_bass_underworld"
+      ],
+      "chord": [],
+      "lead": [
+        "acoustic_note_guitar_underworld"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "westway",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_westway_msv"
+      ],
+      "bass": [
+        "synth_note_bass_westway"
+      ],
+      "chord": [
+        "chord_chord_westway_1",
+        "chord_chord_westway_2"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "layabout",
+    "filled_roles": 3,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_layabout"
+      ],
+      "chord": [
+        "chord_piano_layabout"
+      ],
+      "lead": [
+        "synth_note_lead_c_layabout_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "atdawn",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_atdawn_1",
+        "synth_note_pad_atdawn_2",
+        "synth_note_pad_atdawn_3",
+        "synth_note_synth_atdawn_1",
+        "synth_note_synth_atdawn_2",
+        "synth_note_synth_atdawn_3",
+        "synth_note_synth_atdawn_4",
+        "synth_note_synth_atdawn_5"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_atdawn_1",
+        "chord_chord_atdawn_2",
+        "chord_piano_atdawn_1",
+        "chord_piano_atdawn_2",
+        "chord_piano_atdawn_3",
+        "chord_piano_atdawn_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "tension",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [],
+      "chord": [
+        "chord_chord_tension_1",
+        "chord_chord_tension_2",
+        "chord_harmonics_tension_1",
+        "chord_harmonics_tension_2",
+        "chord_harmonics_tension_3"
+      ],
+      "lead": [
+        "acoustic_note_guitar_tension_1",
+        "acoustic_note_guitar_tension_2",
+        "acoustic_note_guitar_tension_3",
+        "acoustic_note_guitar_tension_4",
+        "acoustic_note_guitar_tension_5"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "doubleagent",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_doubleagent_1",
+        "synth_note_synth_doubleagent_2",
+        "synth_note_synth_doubleagent_3",
+        "synth_note_synth_doubleagent_4",
+        "synth_note_synth_doubleagent_5"
+      ],
+      "bass": [
+        "synth_note_bass_doubleagent_1",
+        "synth_note_bass_doubleagent_2",
+        "synth_note_bass_doubleagent_3",
+        "synth_note_bass_doubleagent_4"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "sunstream",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [],
+      "chord": [
+        "chord_chord_sunstream_1",
+        "chord_chord_sunstream_2",
+        "chord_chord_sunstream_3",
+        "chord_chord_sunstream_4",
+        "chord_piano_sunstream_1",
+        "chord_piano_sunstream_2",
+        "chord_piano_sunstream_3",
+        "chord_piano_sunstream_4"
+      ],
+      "lead": [
+        "synth_note_lead_c_sunstream_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "wayhome",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_wayhome_1",
+        "synth_note_bass_wayhome_2",
+        "synth_note_bass_wayhome_3",
+        "synth_note_bass_wayhome_4"
+      ],
+      "chord": [
+        "chord_epiano_wayhome_1",
+        "chord_epiano_wayhome_2",
+        "chord_epiano_wayhome_3",
+        "chord_epiano_wayhome_4",
+        "chord_epiano_wayhome_5"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "nighttrain",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_nighttrain_1",
+        "synth_note_bass_nighttrain_2",
+        "synth_note_bass_nighttrain_3",
+        "synth_note_bass_nighttrain_4"
+      ],
+      "chord": [
+        "chord_chord_nighttrain_1",
+        "chord_chord_nighttrain_2",
+        "chord_chord_nighttrain_3",
+        "chord_chord_nighttrain_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "smokestack",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_smokestack_1",
+        "synth_note_pad_smokestack_2",
+        "synth_note_pad_smokestack_3",
+        "synth_note_pad_smokestack_4",
+        "synth_note_pad_smokestack_5"
+      ],
+      "bass": [
+        "synth_note_bass_smokestack_1",
+        "synth_note_bass_smokestack_2",
+        "synth_note_bass_smokestack_3"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "trickle",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_trickle_1",
+        "synth_note_pad_trickle_2",
+        "synth_note_pad_trickle_3"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_piano_trickle_1",
+        "chord_piano_trickle_2",
+        "chord_piano_trickle_3",
+        "chord_piano_trickle_4",
+        "chord_piano_trickle_5"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "darkdancer",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_darkdancer_1",
+        "synth_note_synth_darkdancer_2",
+        "synth_note_synth_darkdancer_3"
+      ],
+      "bass": [
+        "synth_note_bass_darkdancer_1",
+        "synth_note_bass_darkdancer_2",
+        "synth_note_bass_darkdancer_3",
+        "synth_note_bass_darkdancer_4"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "allofme",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_allofme_1",
+        "synth_note_pad_allofme_2",
+        "synth_note_pad_allofme_3",
+        "synth_note_pad_allofme_4",
+        "synth_note_synth_allofme"
+      ],
+      "bass": [
+        "synth_note_bass_allofme"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "anodyne",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_b_anodyne",
+        "synth_note_bass_e_anodyne_1",
+        "synth_note_bass_e_anodyne_2",
+        "synth_note_bass_g_anodyne"
+      ],
+      "chord": [
+        "chord_chord_d_anodyne",
+        "chord_chord_dm_anodyne"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "indigo",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_indigo_1",
+        "synth_note_pad_indigo_2",
+        "synth_note_pad_indigo_3",
+        "synth_note_pad_indigo_4",
+        "synth_note_synth_c_indigo_msv"
+      ],
+      "bass": [
+        "synth_note_bass_indigo"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "openhighway",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_openhighway"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_openhighway_1",
+        "chord_chord_openhighway_2",
+        "chord_chord_openhighway_3",
+        "chord_chord_openhighway_4",
+        "chord_chord_openhighway_5"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "paradox",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_paradox_1",
+        "synth_note_pad_paradox_2",
+        "synth_note_pad_paradox_3",
+        "synth_note_pad_paradox_4",
+        "synth_note_synth_c_paradox_prsm"
+      ],
+      "bass": [
+        "synth_note_bass_paradox"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "waves",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_waves_msv",
+        "synth_note_pad_waves_1",
+        "synth_note_pad_waves_2",
+        "synth_note_pad_waves_3",
+        "synth_note_synth_waves"
+      ],
+      "bass": [
+        "synth_note_bass_waves"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "absorbed",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_absorbed_msv"
+      ],
+      "bass": [
+        "synth_note_bass_absorbed_1",
+        "synth_note_bass_absorbed_2",
+        "synth_note_bass_absorbed_3",
+        "synth_note_bass_absorbed_4"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "boulers",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_boulers_msv"
+      ],
+      "chord": [
+        "chord_chord_boulers_1",
+        "chord_chord_boulers_2",
+        "chord_chord_boulers_3",
+        "chord_chord_boulers_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "drivingwithu",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_drivingwithu"
+      ],
+      "chord": [
+        "chord_chord_drivingwithu_1",
+        "chord_chord_drivingwithu_2",
+        "chord_chord_drivingwithu_3",
+        "chord_chord_drivingwithu_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "prance",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_d_prance"
+      ],
+      "chord": [
+        "synth_misc_chord_am_prance",
+        "synth_misc_chord_dm_prance",
+        "synth_misc_chord_em_prance_1",
+        "synth_misc_chord_em_prance_2"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "purplewaterfall",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_purplewaterfall_1",
+        "synth_note_synth_purplewaterfall_2",
+        "synth_note_synth_purplewaterfall_3"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_purplewaterfall_1",
+        "chord_chord_purplewaterfall_2"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "skyatnight",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_skyatnight"
+      ],
+      "chord": [
+        "chord_chord_skyatnight_1",
+        "chord_chord_skyatnight_2",
+        "chord_chord_skyatnight_3",
+        "chord_chord_skyatnight_4"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "braw",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_braw_1",
+        "bass_bass_c_braw_2"
+      ],
+      "chord": [
+        "synth_misc_chord_am_braw",
+        "synth_misc_chord_cm_braw"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "calinights",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_calinights"
+      ],
+      "chord": [
+        "chord_chord_calinights_1",
+        "chord_chord_calinights_2",
+        "chord_chord_calinights_3"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "flashinglights",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_flashinglights_1",
+        "synth_note_synth_flashinglights_2",
+        "synth_note_synth_flashinglights_3"
+      ],
+      "bass": [
+        "synth_note_bass_flashinglights"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "hover",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_hover_1",
+        "synth_note_pad_hover_2"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_hover_1",
+        "chord_chord_hover_2"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "lunarbodi",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_lunarbodi_msv",
+        "synth_note_synth_lunarbodi_1",
+        "synth_note_synth_lunarbodi_2"
+      ],
+      "bass": [
+        "bass_bass_c_lunarbodi_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "neuboy",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_neuboy_msv"
+      ],
+      "chord": [
+        "chord_chord_neuboy_1",
+        "chord_chord_neuboy_2",
+        "chord_chord_neuboy_3"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "rose",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_d_rose",
+        "bass_bass_e_rose"
+      ],
+      "chord": [
+        "synth_misc_chord_am_rose",
+        "synth_misc_chord_em_rose"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "santoku",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_c_santoku",
+        "synth_note_bass_d_santoku"
+      ],
+      "chord": [
+        "chord_chord_dsus_santoku",
+        "chord_chord_esus_santoku"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "cluedo",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_keys_c_cluedo_msv",
+        "synth_note_synth_cluedo"
+      ],
+      "bass": [
+        "bass_bass_cluedo"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "coasting",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_coasting_msv_1",
+        "synth_note_synth_c_coasting_msv_2"
+      ],
+      "bass": [
+        "synth_note_bass_coasting"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "crazyeyes",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_crazyeyes_msv"
+      ],
+      "chord": [
+        "chord_chord_crazyeyes_1",
+        "chord_chord_crazyeyes_2"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "ikaro",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_d_ikaro"
+      ],
+      "chord": [
+        "synth_misc_chord_dm_ikaro",
+        "synth_misc_chord_gm_ikaro"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "kerala",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_g_kerala"
+      ],
+      "chord": [
+        "chord_chord_c_m_kerala",
+        "chord_chord_d_m_kerala"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "ontheroad",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_ontheroad_1",
+        "synth_note_synth_ontheroad_2"
+      ],
+      "bass": [
+        "synth_note_bass_ontheroad"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "phaze",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_f_phaze_1",
+        "synth_note_pad_f_phaze_2"
+      ],
+      "bass": [
+        "synth_note_bass_c_phaze"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "preacher",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_g_preacher"
+      ],
+      "chord": [
+        "synth_misc_chord_gm_preacher_1",
+        "synth_misc_chord_gm_preacher_2"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "sitters",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_g_sitters_mnrk"
+      ],
+      "chord": [
+        "synth_misc_chord_dm_sitters",
+        "synth_misc_chord_gm_sitters"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "sneaker",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_e_sneaker",
+        "bass_bass_e_sneaker_ps"
+      ],
+      "chord": [
+        "synth_misc_chord_g_sneaker_ps"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "surface",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_smooth_surface_prsm",
+        "synth_note_synth_surface"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_surface"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "triptych",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_triptych_1",
+        "synth_note_synth_triptych_2"
+      ],
+      "bass": [
+        "synth_note_bass_c_triptych_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "aerodub",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_aerodub"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_aerodub"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "again",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_a_see_u_again_synth_msv"
+      ],
+      "chord": [],
+      "lead": [
+        "acoustic_note_guitar_c_see_u_again_synth_prsm"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "anytime",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_anytime_msv"
+      ],
+      "bass": [],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_anytime_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "clan",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_b_clan"
+      ],
+      "bass": [
+        "synth_note_bass_d_clan"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "coldwire",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_keys_c_coldwire_msv"
+      ],
+      "bass": [
+        "bass_bass_c_coldwire_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "creeks",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_creeks_msv"
+      ],
+      "bass": [
+        "bass_bass_c_creeks_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "diq",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_g_diq_msv"
+      ],
+      "bass": [
+        "synth_note_bass_f_diq_mnrk"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "dub",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_c_aero_dub_msv"
+      ],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_aero_dub_prsm"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "edropalace",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_edropalace_msv"
+      ],
+      "bass": [
+        "bass_bass_c_edropalace_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "flow",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_d_flow"
+      ],
+      "chord": [
+        "piano_keys_chord_dm_flow"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "galleries",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_galleries_msv"
+      ],
+      "bass": [
+        "bass_bass_c_galleries_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "goldpool",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_piano_c_goldpool_prsm"
+      ],
+      "bass": [
+        "bass_bass_c_goldpool_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "highway",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_open_highway_msv"
+      ],
+      "bass": [
+        "synth_note_bass_c_open_highway_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "lights",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_g_neon_lights_msv"
+      ],
+      "bass": [
+        "synth_note_bass_g_neon_lights_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "marabu",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "synth_note_bass_d_marabu"
+      ],
+      "chord": [
+        "chord_chord_d_m_marabu"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "motor",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_sub_b_motor_mnrk"
+      ],
+      "chord": [
+        "synth_misc_chord_a_m_motor"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "niagara",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_g_niagara_msv"
+      ],
+      "bass": [
+        "synth_note_bass_g_niagara_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "nokturnal",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_piano_c_nokturnal_prsm"
+      ],
+      "bass": [
+        "bass_bassslide_nokturnal"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "nova",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_keys_c_nova_msv"
+      ],
+      "bass": [],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_nova_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "ondada",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_keys_c_ondada_msv"
+      ],
+      "bass": [
+        "bass_bass_c_ondada_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "palaces",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_palaces_msv"
+      ],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_palaces_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "pride",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_f_pride"
+      ],
+      "chord": [
+        "synth_misc_chord_cm_pride"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "prismatic",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_prismatic"
+      ],
+      "bass": [],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_prismatic_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "proto",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_c_proto_mnrk"
+      ],
+      "bass": [
+        "synth_note_bass_c_proto"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "samboogie",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_keys_c_samboogie_msv"
+      ],
+      "bass": [
+        "bass_bass_c_samboogie_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "seabed",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_synth_seabed"
+      ],
+      "bass": [
+        "synth_note_bass_c_seabed_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "shadow",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_shadow"
+      ],
+      "bass": [
+        "synth_note_bass_shadow"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "sky",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_clear_sky_msv"
+      ],
+      "bass": [
+        "synth_note_bass_c_clear_sky_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "smokes",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_smokes_msv"
+      ],
+      "bass": [
+        "bass_bass_bm_smokes_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "soulfiles",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "keys_keys_c_soulfiles_msv"
+      ],
+      "bass": [
+        "bass_bass_c_soulfiles_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "soulringer",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_c_soulringer_msv"
+      ],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_soulringer_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "stucco",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_stucco_prsm"
+      ],
+      "bass": [
+        "bass_bass_c_stucco_msv"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "takeit",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "organ_organ_125_g_takeit"
+      ],
+      "bass": [
+        "bass_bass_d_takeit"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "threekay",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_f_threekay"
+      ],
+      "chord": [
+        "piano_keys_chord_g_m_threekay"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "toldyou",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_toldyou_msv"
+      ],
+      "bass": [
+        "bass_bass_toldyou"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "train",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_ghost_train_prsm"
+      ],
+      "bass": [],
+      "chord": [],
+      "lead": [
+        "synth_note_lead_c_ghost_train_msv"
+      ]
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "tricolour",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_tricolour"
+      ],
+      "bass": [],
+      "chord": [
+        "chord_chord_tricolour"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "vibes",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [
+        "synth_note_pad_c_vibes_msv"
+      ],
+      "bass": [
+        "bass_bass_c_vibes_prsm"
+      ],
+      "chord": [],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  },
+  {
+    "family": "wadein",
+    "filled_roles": 2,
+    "complete": false,
+    "parts": {
+      "synth": [],
+      "bass": [
+        "bass_bass_a_wadein"
+      ],
+      "chord": [
+        "synth_misc_chord_bm_wadein"
+      ],
+      "lead": []
+    },
+    "warning": "Name-based match only; key/tempo/audio compatibility unverified"
+  }
+]
