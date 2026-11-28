@@ -28,6 +28,9 @@ Respect the platform's app lifecycle: initialization, UI/frame callback, bounded
 ## Wi-Fi and BLE
 The own stack combination is selected because the FM-1 has constrained memory and the vendor radio libraries are not suitable for a combined GPL Link firmware. Hardware validation is still required for simultaneous Wi-Fi, BLE MIDI, and sustained audio.
 
+## Sample storage
+Do not enable the optional SD build feature for the stock FM-1. The stock unit has no microSD slot. The community microSD board is experimental; only limited card mounting/reading has been demonstrated, while writes and sample streaming remain unvalidated. Keep the first firmware target compatible with stock hardware and use a measured embedded sample pack unless the user explicitly chooses the modded hardware path.
+
 ## Recovery
 - Treat application firmware and bootloader as separate update domains.
 - Do not include bootloader replacement in normal ROMPLR releases.
