@@ -39,6 +39,12 @@ def field(text: str, size: int) -> bytes:
 
 
 def read_wav(path: Path) -> tuple[int, list[int]]:
+    with path.open('rb') as handle:
+        head = handle.read(40)
+    if head.startswith(b'version https://git-lfs'):
+        raise SystemExit(
+            f'{path} is a Git LFS pointer, not a WAV. '
+            'From the repo root: git lfs checkout -- assets/samples')
     with wave.open(str(path), 'rb') as handle:
         channels, width, rate, frames, _, _ = (
             handle.getnchannels(), handle.getsampwidth(), handle.getframerate(),
