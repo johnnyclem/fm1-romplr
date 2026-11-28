@@ -10,6 +10,7 @@ The repository is an architecture/specification scaffold. No buildable firmware 
 - [ ] Run host simulator and browser emulator tests.
 - [ ] Flash on physical FM-1 and verify Wi-Fi peer discovery.
 - [ ] Record hardware revision, flash chip, firmware identity, and recovery path.
+- [ ] Decide stock-hardware embedded sample pack versus experimental microSD-mod target; measure available flash after platform features.
 
 Exit: repeatable baseline build and successful recovery.
 
