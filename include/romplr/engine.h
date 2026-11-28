@@ -37,8 +37,9 @@ void romplr_engine_shutdown(void);
 bool romplr_engine_request_patch(romplr_patch_id_t patch_id);
 bool romplr_engine_note_on(const romplr_note_on_event_t *event);
 bool romplr_engine_note_off(const romplr_note_off_event_t *event);
-void romplr_engine_render(float *interleaved_output, uint16_t frames,
-                          uint8_t channels);
+/* fm1-base app_render uses signed 32-bit stereo samples and a Q12 master gain. */
+void romplr_engine_render(int32_t *interleaved_stereo_q23, uint32_t frames,
+                          uint32_t master_q12);
 
 #ifdef __cplusplus
 }
