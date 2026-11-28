@@ -1,0 +1,58 @@
+# ROMPLR product specification
+
+## First-release intent
+A standalone sample-based instrument for the M-VAVE FM-1, with Neon-Link synchronization integrated as a core timing feature. Exact sample format, voice architecture, number of parts, and polyphony are implementation decisions to validate against the FM-1 memory and audio budget.
+
+## MVP user capabilities
+1. Browse and select installed ROMPLR patches.
+2. Play notes from supported FM-1 controls and MIDI inputs.
+3. Receive and transmit MIDI notes through supported platform ports.
+4. Set a local tempo when not following Link.
+5. Join an Ableton Link session over 2.4 GHz Wi-Fi.
+6. Follow shared tempo and beat phase without audible discontinuities.
+7. Start/stop sequenced playback in response to Link transport where supported.
+8. Save user settings and patch selection without blocking audio.
+
+## Instrument model
+- **Patch:** playable instrument definition and references to sample data.
+- **Sample region:** sample plus key/velocity range and playback parameters.
+- **Part:** MIDI channel / instrument assignment and mix controls.
+- **Voice:** one active note instance with bounded playback state.
+- **Preset bank:** indexed collection of patches with metadata.
+- **Performance state:** active patch/part selections and user mix settings.
+
+The first implementation should favor a small, robust sample format and predictable playback over broad format compatibility. Sample assets should be converted offline into a documented runtime format.
+
+## Audio engine requirements
+- Bounded polyphony with deterministic voice stealing.
+- Sample-accurate note-on/note-off scheduling at render-block boundaries.
+- Pitch playback with interpolation selected by CPU budget.
+- Envelope and gain stage per voice.
+- Per-part gain and pan only if the hardware output path and CPU budget support them.
+- No heap allocation, file I/O, or blocking synchronization in render.
+- Click-free voice start/stop and patch changes.
+- Diagnostic counters for voice exhaustion, underruns, queue overflow, and render overruns.
+
+## Patch loading
+1. Parse and validate metadata.
+2. Check sample references, sizes, and bounds.
+3. Load/cache sample data needed by the selected patch.
+4. Build immutable render metadata.
+5. Publish the prepared patch atomically at a safe boundary.
+6. Retain the previous patch if any step fails.
+
+## Out of scope for first milestone
+- User-facing sample recording or resampling.
+- Arbitrary desktop sample formats on-device.
+- Cloud sample downloads.
+- Multi-device sample transfer UI.
+- Advanced synthesis engines or large effects chains.
+- Unverified claims about polyphony or simultaneous Wi-Fi/BLE/audio performance.
+
+## Acceptance criteria
+- A built-in patch plays reliably from supported MIDI input.
+- Repeated note-on/off does not leak voices or accumulate stale events.
+- Patch changes do not block audio.
+- The device remains playable when Wi-Fi is disabled or disconnected.
+- Audio render stays within its measured budget under Link traffic.
+- A release includes a sample-asset manifest and provenance for every distributed asset.
