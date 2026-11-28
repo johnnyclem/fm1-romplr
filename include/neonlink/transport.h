@@ -35,7 +35,7 @@ typedef struct {
 bool neonlink_init(void);
 void neonlink_shutdown(void);
 bool neonlink_enable(bool enabled);
-bool neonlink_set_local_tempo(uint32_t milli_bpm);
+bool neonlink_request_tempo(uint32_t milli_bpm);
 bool neonlink_read_snapshot(neonlink_snapshot_t *out_snapshot);
 
 #ifdef __cplusplus
