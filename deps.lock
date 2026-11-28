@@ -1,0 +1,4 @@
+# Upstream dependency pin for reproducible integration.
+fm1-base = faa386fd901d022e5fa3be01afd288ede59426e6
+# felucca-bsp is pinned by the fm1-base git submodule at this revision.
+# Record its full gitlink SHA after cloning fm1-base recursively.
