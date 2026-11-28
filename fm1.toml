@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Based on fm1-base/examples/link/fm1.toml; revalidate against pinned upstream.
+name = "NEON ROMPLR"
+id_prefix = "FM-1_42"
+usb_manufacturer = "Neon-Link"
+usb_product = "NEON ROMPLR"
+ble = true
+ble_stack = "own"
+wifi = true
+wifi_stack = "own"
+link = true
+licence = "GPL-3.0-only"
+usb_audio_in = false
+usb_audio_out = false
