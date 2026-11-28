@@ -69,6 +69,9 @@ Cross-boundary messages are fixed-size, bounded, and non-blocking. Queue overflo
 | Storage unavailable | Boot into safe built-in patch or diagnostic mode |
 | Update interrupted | Rely on platform recovery/update mechanism; do not modify bootloader in normal app update |
 
+## Sample storage boundary
+The stock FM-1 has no microSD slot and has 1 MiB of SPI NOR flash shared by boot, application, settings, and user data. Keep sample access behind a storage abstraction. The default stock-hardware path must use a deliberately small, measured built-in sample pack; it must not assume the full external ROMPLR library fits. A microSD backend is a separate hardware variant and remains experimental until card read/write, sample streaming, and long-duration operation are validated.
+
 ## Memory policy
 The FM-1 is constrained. Avoid large dynamic allocations and full-bank loading. Use bounded voice counts, streaming only if storage latency has been measured, and explicit budgets for sample cache, voices, event queues, UI, and radio.
 
