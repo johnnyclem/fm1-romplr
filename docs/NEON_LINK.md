@@ -14,7 +14,7 @@ Conceptual interface:
 - request start/stop if supported by the selected Link API;
 - publish a compact, monotonic clock snapshot to the timing service.
 
-The concrete C API must be bound to the pinned fm1-base revision during platform integration. Do not guess function signatures from this document.
+The current upstream platform exposes the Link surface through plat.h: plat_link_on, plat_link_enable, plat_link_peers, plat_link_mpb, plat_link_beat_at, plat_link_time_at, plat_link_phase, plat_link_playing, plat_link_set_tempo, plat_link_set_playing, plat_link_now, and plat_link_t24. Bind the adapter to the exact signatures in the pinned revision; do not duplicate Link discovery or session math.
 
 ## Timing model
 - Link session time is the shared reference.
