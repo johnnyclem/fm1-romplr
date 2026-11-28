@@ -10,7 +10,7 @@ Conceptual interface:
 - initialize / shutdown;
 - enable / disable session;
 - read session state (connected peers, tempo, beat phase, quantum, transport state if exposed);
-- request tempo changes;
+- request shared-session tempo changes;
 - request start/stop if supported by the selected Link API;
 - publish a compact, monotonic clock snapshot to the timing service.
 
