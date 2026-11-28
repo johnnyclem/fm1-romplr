@@ -16,6 +16,9 @@ The existing dev branch contains a separate Akai MPC Sample ROMPLR handoff and a
 7. Start/stop sequenced playback in response to Link transport where supported.
 8. Save user settings and patch selection without blocking audio.
 
+## Storage constraint
+The unmodified FM-1 has no microSD slot and only 1 MiB of SPI NOR flash shared with firmware and user data. The first stock-hardware release therefore needs a small curated sample pack whose exact size is measured after the firmware, Link stack, and settings footprint are known. The 1,718-patch MPC Sample bank on the separate dev branch must not be treated as a drop-in full library for the FM-1. A microSD expansion is a future hardware-specific option; the community SD mod is experimental and sample streaming has not been validated for release.
+
 ## Instrument model
 - **Patch:** playable instrument definition and references to sample data.
 - **Sample region:** sample plus key/velocity range and playback parameters.
