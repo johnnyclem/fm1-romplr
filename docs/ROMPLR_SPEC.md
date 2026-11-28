@@ -3,6 +3,9 @@
 ## First-release intent
 A standalone sample-based instrument for the M-VAVE FM-1, with Neon-Link synchronization integrated as a core timing feature. Exact sample format, voice architecture, number of parts, and polyphony are implementation decisions to validate against the FM-1 memory and audio budget.
 
+## Existing ROMPLR work in this repository
+The existing dev branch contains a separate Akai MPC Sample ROMPLR handoff and asset package. It is not FM-1 firmware and is intentionally not merged into this FM-1 branch. Its patch-bank schema and sample library may be evaluated as a possible content source, but no code or audio assets are copied until their technical compatibility and redistribution rights are confirmed.
+
 ## MVP user capabilities
 1. Browse and select installed ROMPLR patches.
 2. Play notes from supported FM-1 controls and MIDI inputs.
