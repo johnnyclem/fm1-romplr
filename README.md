@@ -14,7 +14,7 @@ A GPL-3.0-only custom firmware for the M-VAVE FM-1. The first release combines a
 ## Platform
 Built on [fm1-base](https://github.com/charlesvestal/fm1-base) and [felucca-bsp](https://github.com/charlesvestal/felucca-bsp), with the platform's own Wi-Fi and BLE stacks. The optional Ableton Link component requires the own Wi-Fi stack and makes the distributed firmware GPL-3.0-only.
 
-The platform is beta. Pin an exact upstream commit before integrating or publishing a binary; do not build production releases against an unpinned moving branch.
+The platform is beta. Pin an exact upstream commit before integrating or publishing a binary; do not build production releases against an unpinned moving branch. The stock FM-1 has no microSD slot and only 1 MiB of SPI flash, so the sample-library/storage target is an explicit product decision; the experimental microSD hardware mod is not assumed.
 
 ## Documentation
 - [Architecture](docs/ARCHITECTURE.md)
