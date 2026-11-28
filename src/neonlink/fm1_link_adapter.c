@@ -48,7 +48,7 @@ bool neonlink_enable(bool enabled)
     return true;
 }
 
-bool neonlink_set_local_tempo(uint32_t milli_bpm)
+bool neonlink_request_tempo(uint32_t milli_bpm)
 {
     int64_t mpb;
 
